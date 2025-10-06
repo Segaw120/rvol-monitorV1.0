@@ -1,0 +1,15 @@
+streamlit
+plotly
+pandas
+python-dotenv
+pytz
+psycopg2-binary
+streamlit-autorefresh
+yahooquery
+supabase
+postgrest
+requests
+numpy
+feedparser
+requests_oauthlib
+scipy
